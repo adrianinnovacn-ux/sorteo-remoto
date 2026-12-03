@@ -14,7 +14,7 @@ const NOMBRES_INICIALES = [
 
 let nombres = [...NOMBRES_INICIALES];
 
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "Público")));
 
 io.on("connection", (socket) => {
   socket.emit("estado", nombres);
